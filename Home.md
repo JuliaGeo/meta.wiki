@@ -1,3 +1,3 @@
-JuliaGeo is an organization that contains a number of related Julia projects for manipulating, querying, and processing geospatial geometry data. This document tracks some ways to get involved in the JuliaGeo ecosystem - packages, how to contribute, educational material, and more.
+JuliaGeo is an organization that contains a number of related Julia projects for manipulating, querying, and processing geospatial geometry data. This wiki lists some of the existing libraries available, as well as ways to get involved in the JuliaGeo ecosystem: packages, educational material, and more.
 
 You might be interested in our [mailing list](https://groups.google.com/forum/#!forum/julia-geo) where we ask questions and discuss progress on geo-related Julia packages.
