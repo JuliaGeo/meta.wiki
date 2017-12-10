@@ -1,7 +1,7 @@
 Here's a partial listing of some of the existing libraries in julia that you can use for working with geospatial data. Not all of them are listed under the JuliaGeo organization, but some of them might get moved over.
 
 ## Wrappers for C Libraries
-- [LibGEOS.jl](https://github.com/JuliaGeo/LibGEOS.jl) ([might be renamed to GEOS.jl](https://github.com/JuliaGeo/LibGEOS.jl/issues/10)) is a wrapper to GEOS for performing geospatial operations on vector geometries
+- [LibGEOS.jl](https://github.com/JuliaGeo/LibGEOS.jl) is a wrapper to GEOS for performing geospatial operations on vector geometries
 - [Proj4.jl](https://github.com/JuliaGeo/Proj4.jl) is a wrapper to PROJ.4 for performing cartographic projections
 - [GDAL.jl](https://github.com/visr/GDAL.jl) is a wrapper to GDAL (Geospatial Data Abstraction Library) for reading and writing raster and vector datasets.
 - [ArchGDAL.jl](https://github.com/yeesian/ArchGDAL.jl) builds on top of GDAL.jl for a more julian user experience
