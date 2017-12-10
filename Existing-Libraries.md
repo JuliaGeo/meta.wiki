@@ -4,8 +4,8 @@ Here's a partial listing of some of the existing libraries in julia that you can
 - [LibGEOS.jl](https://github.com/JuliaGeo/LibGEOS.jl) ([might be renamed to GEOS.jl](https://github.com/JuliaGeo/LibGEOS.jl/issues/10)) is a wrapper to GEOS for performing geospatial operations on vector geometries
 - [Proj4.jl](https://github.com/FugroRoames/Proj4.jl) is a wrapper to PROJ.4 for performing cartographic projections
 - [RasterIO.jl](https://github.com/wkearn/RasterIO.jl) is a wrapper to GDAL for reading and writing geospatial raster datasets (currently owned by [Will](https://github.com/wkearn))
-- ~~OGR.jl (currently up-for-grabs from [OGR_Wrapper](https://github.com/meggart/OGR_Wrapper)) -- is a wrapper to GDAL/OGR for reading and writing vector datasets (auto-generated wrapper using Clang by [Fabian](https://github.com/meggart/))~~
 - [GDAL.jl](https://github.com/visr/GDAL.jl) is a wrapper to GDAL (Geospatial Data Abstraction Library) for reading and writing raster and vector datasets.
+- [ArchGDAL.jl](https://github.com/yeesian/ArchGDAL.jl) builds on top of GDAL.jl for a more julian user experience
 
 ## Native Julia libraries
 - [Geodesy.jl](https://github.com/JuliaGeo/Geodesy.jl) -- is a julia package for working with points defined in different coordinate systems, with support for LLA/ENU/ECEF currently.
@@ -13,6 +13,6 @@ Here's a partial listing of some of the existing libraries in julia that you can
 - [GeoJSON.jl](https://github.com/JuliaGeo/GeoJSON.jl) is a julia package that provides utilities for encoding and decoding GeoJSON formatted data.
 
 ## Related Projects
-- [NetCDF.jl](https://github.com/meggart/NetCDF.jl) provides a high-level and a medium-level interface for writing and reading netcdf files.
+- [NetCDF.jl](https://github.com/JuliaGeo/NetCDF.jl) and [NCDatasets.jl](https://github.com/Alexander-Barth/NCDatasets.jl) provides a high-level and a medium-level interface for writing and reading netcdf files.
 - [GMT.jl](https://github.com/joa-quim/GMT.jl) provides a wrapper for working with the [G]eneric [M]apping [T]ools (GMT) library in julia.
-- [OpenStreetMap.jl](https://github.com/tedsteiner/OpenStreetMap.jl) provides basic functionality for parsing, viewing, and working with OpenStreetMap map data.
+- [OpenStreetMap.jl](https://github.com/tedsteiner/OpenStreetMap.jl) and [OpenStreetMap2.jl](https://github.com/yeesian/OpenStreetMap2.jl) provides basic functionality for parsing, viewing, and working with OpenStreetMap map data.
