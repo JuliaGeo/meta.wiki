@@ -12,5 +12,6 @@ Here's a partial listing of some of the existing libraries in julia that you can
 - [Shapefile.jl](https://github.com/JuliaGeo/Shapefile.jl) is a julia package that parses in ESRI Shapefiles.
 - [GeoJSON.jl](https://github.com/JuliaGeo/GeoJSON.jl) is a julia package that provides utilities for encoding and decoding GeoJSON formatted data.
 
-## Related Projects
+## Other Projects
 - [OpenStreetMap.jl](https://github.com/tedsteiner/OpenStreetMap.jl) and [OpenStreetMap2.jl](https://github.com/yeesian/OpenStreetMap2.jl) provides basic functionality for parsing, viewing, and working with OpenStreetMap map data.
+- [LibSpatialIndex.jl](https://github.com/yeesian/LibSpatialIndex.jl) provides functionality for spatially indexing kD bounding box data (based on [libspatialindex](https://github.com/libspatialindex/libspatialindex))
