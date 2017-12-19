@@ -15,4 +15,3 @@ Here's a partial listing of some of the existing libraries in julia that you can
 
 ## Related Projects
 - [OpenStreetMap.jl](https://github.com/tedsteiner/OpenStreetMap.jl) and [OpenStreetMap2.jl](https://github.com/yeesian/OpenStreetMap2.jl) provides basic functionality for parsing, viewing, and working with OpenStreetMap map data.
-- [RasterIO.jl](https://github.com/wkearn/RasterIO.jl) is a wrapper to GDAL for reading and writing geospatial raster datasets (currently owned by [Will](https://github.com/wkearn))
